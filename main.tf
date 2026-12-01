@@ -26,7 +26,7 @@ data "aws_ami" "ubuntu" {
   }
 }
 
-# 4. Змінна для типу інстансу (як вимагає методичка)
+# 4. Змінна для типу інстансу
 variable "instance_type" {
   description = "Тип віртуальної машини EC2"
   type        = string
